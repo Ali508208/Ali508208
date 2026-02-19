@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ali508208" alt="ali508208" /></a> </p>
 
-<p align="left"> <a href="https://twitter.com/alihamza508208" target="blank"><img src="https://img.shields.io/twitter/follow/alihamza508208?logo=twitter&style=for-the-badge" alt="alihamza508208" /></a> </p>
+<p align="left"> <a href="https://twitter.com/ali508208" target="blank"><img src="https://img.shields.io/twitter/follow/ali508208?logo=twitter&style=for-the-badge" alt="ali508208" /></a> </p>
 
 - 🔭 I’m currently working on **Cross-platform Mobile Apps (Flutter & React Native)**
 
@@ -29,17 +29,15 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://codepen.io/alihamza508208" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="alihamza508208" height="30" width="40" /></a>
-<a href="https://dev.to/dev.to alihamza508208" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="dev.to alihamza508208" height="30" width="40" /></a>
-<a href="https://twitter.com/alihamza508208" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="alihamza508208" height="30" width="40" /></a>
+<a href="https://dev.to/dev.to ali508208" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="dev.to ali508208" height="30" width="40" /></a>
+<a href="https://twitter.com/ali508208" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ali508208" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/https://www.linkedin.com/in/ali-hamza-8196b41b3" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ali-hamza-8196b41b3" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/alihamza508208" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="alihamza508208" height="30" width="40" /></a>
-<a href="https://codesandbox.com/alihamza508208" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="alihamza508208" height="30" width="40" /></a>
-<a href="https://kaggle.com/alihamza508208" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="alihamza508208" height="30" width="40" /></a>
-<a href="https://fb.com/alihamza508208" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="alihamza508208" height="30" width="40" /></a>
+<a href="https://stackoverflow.com/users/32388801/ali-hamza" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="32388801/ali-hamza" height="30" width="40" /></a>
+<a href="https://codesandbox.com/alihamza50000" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="alihamza50000" height="30" width="40" /></a>
+<a href="https://kaggle.com/alihamza300" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="alihamza300" height="30" width="40" /></a>
+<a href="https://fb.com/alihamza50000" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="alihamza50000" height="30" width="40" /></a>
 <a href="https://instagram.com/alihamza50000" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="alihamza50000" height="30" width="40" /></a>
-<a href="https://dribbble.com/alihamza508208" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="alihamza508208" height="30" width="40" /></a>
-<a href="https://www.topcoder.com/members/45900" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="45900" height="30" width="40" /></a>
+<a href="https://www.leetcode.com/leetcode ali508208" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="leetcode ali508208" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
