@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ali Hamza</h1>
-<h3 align="center">Full Stack Engineer | MERN • Next.js • Flutter • AI Solutions</h3>
+<h3 align="center">Full Stack Engineer | MERN/MEAN • Next.js • Flutter • React Native • AI Solutions</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ali508208&label=Profile%20views&color=0e75b6&style=flat" alt="ali508208" /> </p>
 
