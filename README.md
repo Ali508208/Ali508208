@@ -6,7 +6,7 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Ali508208&theme=radical&no-frame=true&margin-w=15" />
+<img src="https://github-profile-trophy.vercel.app/?username=Ali508208&theme=radical&no-frame=true&margin-w=10&margin-h=10" />
 </p>
 
 <p align="left"> <a href="https://twitter.com/ali508208" target="blank"><img src="https://img.shields.io/twitter/follow/ali508208?logo=twitter&style=for-the-badge" alt="ali508208" /></a> </p>
