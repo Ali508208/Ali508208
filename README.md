@@ -3,7 +3,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ali508208&label=Profile%20views&color=0e75b6&style=flat" alt="ali508208" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ali508208" alt="ali508208" /></a> </p>
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Ali508208&theme=radical&no-frame=true&margin-w=15" />
+</p>
 
 <p align="left"> <a href="https://twitter.com/ali508208" target="blank"><img src="https://img.shields.io/twitter/follow/ali508208?logo=twitter&style=for-the-badge" alt="ali508208" /></a> </p>
 
